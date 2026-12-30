@@ -1,0 +1,81 @@
+
+# ==============================
+# Python Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Python Cache & Compiled Files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Jupyter Notebook Checkpoints
+# ==============================
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# IDE & Editor Files
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# ==============================
+# Raw & Processed Data
+# ==============================
+# Ignore local data files; retain folder structure
+data/raw/*
+data/processed/*
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ==============================
+# Databricks Temporary Files
+# ==============================
+.databricks/
+**/.DS_Store
+
+# ==============================
+# Power BI Temporary / Backup Files
+# ==============================
+*.pbit
+*.pbix.bak
+*.tmp
+
+# ==============================
+# Keep Project Deliverables
+# ==============================
+# Keep notebooks, SQL, reports, screenshots,
+# exported Gold tables, and the final PBIX file.

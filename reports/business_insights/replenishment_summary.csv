@@ -1,0 +1,4 @@
+RecommendedAction,ProductCount,TotalReplenishmentQuantity,TotalEstimatedCost
+Monitor and Plan Early,1,6,102.0
+Routine Replenishment,1,4,28.0
+Urgent Replenishment,2,79,253.8

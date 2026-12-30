@@ -1,0 +1,15 @@
+Inventory Snapshot Validation:
+All 227 StockItemHoldings records were last edited on
+31 May 2016. No stock transactions occurred after
+31 May 2016, 12:00 PM.
+
+The inventory snapshot aligns with the end of the
+available transaction period. However, historical
+stock receipts, issues, and adjustments do not fully
+reconcile the current inventory balances. Therefore,
+inventory coverage and excess-stock indicators should
+be treated as estimates rather than confirmed
+inventory conditions.
+
+reports → business_insights
+go to "reports/business_insights/" to get the insights .

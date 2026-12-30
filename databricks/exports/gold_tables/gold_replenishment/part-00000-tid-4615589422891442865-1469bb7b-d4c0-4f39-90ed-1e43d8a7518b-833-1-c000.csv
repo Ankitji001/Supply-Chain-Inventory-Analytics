@@ -1,0 +1,5 @@
+StockItemID,SupplierID,StockItemName,LeadTimeDays,UnitPrice,QuantityOnHand,LastStocktakeQuantity,LastCostPrice,ReorderLevel,TargetStockLevel,SupplierName,InventoryValue,InventoryStatus,TotalProcurementValue,TotalOrderedOuters,TotalReceivedOuters,OutstandingQuantity,ReplenishmentQuantity,EstimatedReplenishmentCost,ReplenishmentPriority,LeadTimeCategory
+78,4,"\"The Gu\" red shirt XML tag t-shirt (White) XS",7,18.0,16,28,7.0,5,20,"Fabrikam, Inc.",112.0,Below Target Stock,1.31273436E8,1562779,1559112,3667,4,28.0,Normal,Short
+86,4,"\"The Gu\" red shirt XML tag t-shirt (White) 5XL",7,18.0,3,15,8.0,5,20,"Fabrikam, Inc.",24.0,Below Reorder Level,1.4517456E8,1512235,1508467,3768,17,136.0,Critical,Short
+184,7,Shipping carton (Brown) 305x305x305mm,14,3.5,38,38,1.9,50,100,"Litware, Inc.",72.2,Below Reorder Level,2.17200875E7,457265,455591,1674,62,117.8,Critical,Medium
+204,7,Tape dispenser (Red),20,32.0,24,24,17.0,20,30,"Litware, Inc.",408.0,Below Target Stock,2.0482025E8,1204825,1201565,3260,6,102.0,Normal,Long

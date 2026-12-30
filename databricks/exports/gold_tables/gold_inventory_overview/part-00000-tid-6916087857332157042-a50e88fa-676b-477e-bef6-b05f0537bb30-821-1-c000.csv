@@ -1,0 +1,228 @@
+SupplierID,StockItemID,StockItemName,LeadTimeDays,UnitPrice,QuantityOnHand,LastStocktakeQuantity,LastCostPrice,ReorderLevel,TargetStockLevel,SupplierName,InventoryValue,InventoryStatus
+12,1,USB missile launcher (Green),14,25.0,175609,171341,9.5,20,100,The Phone Company,1668285.5,Healthy
+12,2,USB rocket launcher (Gray),14,25.0,165538,161435,9.5,20,100,The Phone Company,1572611.0,Healthy
+12,3,Office cube periscope (Black),14,18.5,253190,246900,11.25,10,120,The Phone Company,2848387.5,Healthy
+12,4,USB food flash drive - sushi roll,14,32.0,208109,202964,12.0,5,100,The Phone Company,2497308.0,Healthy
+12,5,USB food flash drive - hamburger,14,32.0,199064,194162,12.0,5,100,The Phone Company,2388768.0,Healthy
+12,6,USB food flash drive - hot dog,14,32.0,196995,192127,12.0,5,100,The Phone Company,2363940.0,Healthy
+12,7,USB food flash drive - pizza slice,14,32.0,205295,200201,12.0,5,100,The Phone Company,2463540.0,Healthy
+12,8,USB food flash drive - dim sum 10 drive variety pack,14,240.0,412277,401980,88.5,10,200,The Phone Company,3.64865145E7,Healthy
+12,9,USB food flash drive - banana,14,32.0,192749,187968,12.0,5,100,The Phone Company,2312988.0,Healthy
+12,10,USB food flash drive - chocolate bar,14,32.0,222572,217048,12.0,5,100,The Phone Company,2670864.0,Healthy
+12,11,USB food flash drive - cookie,14,32.0,203148,198084,12.0,5,100,The Phone Company,2437776.0,Healthy
+12,12,USB food flash drive - donut,14,32.0,200406,195396,12.0,5,100,The Phone Company,2404872.0,Healthy
+12,13,USB food flash drive - shrimp cocktail,14,32.0,197453,192553,12.0,5,100,The Phone Company,2369436.0,Healthy
+12,14,USB food flash drive - fortune cookie,14,32.0,192358,187553,12.0,5,100,The Phone Company,2308296.0,Healthy
+12,15,USB food flash drive - dessert 10 drive variety pack,14,240.0,398290,388445,88.5,10,200,The Phone Company,3.5248665E7,Healthy
+5,16,DBA joke mug - mind if I join you? (White),12,13.0,51836,50541,4.5,15,40,Graphic Design Institute,233262.0,Healthy
+5,17,DBA joke mug - mind if I join you? (Black),12,13.0,62428,60923,4.5,15,40,Graphic Design Institute,280926.0,Healthy
+5,18,DBA joke mug - daaaaaa-ta (White),12,13.0,89207,86985,4.5,15,40,Graphic Design Institute,401431.5,Healthy
+5,19,DBA joke mug - daaaaaa-ta (Black),12,13.0,68800,67153,4.5,15,40,Graphic Design Institute,309600.0,Healthy
+5,20,DBA joke mug - you might be a DBA if (White),12,13.0,66722,65070,4.5,15,40,Graphic Design Institute,300249.0,Healthy
+5,21,DBA joke mug - you might be a DBA if (Black),12,13.0,68683,67023,4.5,15,40,Graphic Design Institute,309073.5,Healthy
+5,22,DBA joke mug - it depends (White),12,13.0,72747,70913,4.5,15,40,Graphic Design Institute,327361.5,Healthy
+5,23,DBA joke mug - it depends (Black),12,13.0,56283,54910,4.5,15,40,Graphic Design Institute,253273.5,Healthy
+5,24,DBA joke mug - I will get you in order (White),12,13.0,57083,55653,4.5,15,40,Graphic Design Institute,256873.5,Healthy
+5,25,DBA joke mug - I will get you in order (Black),12,13.0,47106,45926,4.5,15,40,Graphic Design Institute,211977.0,Healthy
+5,26,DBA joke mug - SELECT caffeine FROM mug (White),12,13.0,61071,59557,4.5,15,40,Graphic Design Institute,274819.5,Healthy
+5,27,DBA joke mug - SELECT caffeine FROM mug (Black),12,13.0,47747,46561,4.5,15,40,Graphic Design Institute,214861.5,Healthy
+5,28,DBA joke mug - two types of DBAs (White),12,13.0,53851,52451,4.5,15,40,Graphic Design Institute,242329.5,Healthy
+5,29,DBA joke mug - two types of DBAs (Black),12,13.0,80978,78955,4.5,15,40,Graphic Design Institute,364401.0,Healthy
+5,30,Developer joke mug - Oct 31 = Dec 25 (White),12,13.0,49248,48000,4.5,15,40,Graphic Design Institute,221616.0,Healthy
+5,31,Developer joke mug - Oct 31 = Dec 25 (Black),12,13.0,79604,77666,4.5,15,40,Graphic Design Institute,358218.0,Healthy
+5,32,Developer joke mug - that's a hardware problem (White),12,13.0,47512,46276,4.5,15,40,Graphic Design Institute,213804.0,Healthy
+5,33,Developer joke mug - that's a hardware problem (Black),12,13.0,60005,58527,4.5,15,40,Graphic Design Institute,270022.5,Healthy
+5,34,Developer joke mug - fun was unexpected at this time (White),12,13.0,65583,63953,4.5,15,40,Graphic Design Institute,295123.5,Healthy
+5,35,Developer joke mug - fun was unexpected at this time (Black),12,13.0,75803,74021,4.5,15,40,Graphic Design Institute,341113.5,Healthy
+5,36,Developer joke mug - when your hammer is C++ (White),12,13.0,49459,48215,4.5,15,40,Graphic Design Institute,222565.5,Healthy
+5,37,Developer joke mug - when your hammer is C++ (Black),12,13.0,61318,59755,4.5,15,40,Graphic Design Institute,275931.0,Healthy
+5,38,Developer joke mug - inheritance is the OO way to become wealthy (White),12,13.0,58431,57002,4.5,15,40,Graphic Design Institute,262939.5,Healthy
+5,39,Developer joke mug - inheritance is the OO way to become wealthy (Black),12,13.0,66353,64705,4.5,15,40,Graphic Design Institute,298588.5,Healthy
+5,40,"Developer joke mug - (hip, hip, array) (White)",12,13.0,82969,80939,4.5,15,40,Graphic Design Institute,373360.5,Healthy
+5,41,"Developer joke mug - (hip, hip, array) (Black)",12,13.0,79138,77229,4.5,15,40,Graphic Design Institute,356121.0,Healthy
+5,42,Developer joke mug - understanding recursion requires understanding recursion (White),12,13.0,61075,59525,4.5,15,40,Graphic Design Institute,274837.5,Healthy
+5,43,Developer joke mug - understanding recursion requires understanding recursion (Black),12,13.0,59174,57721,4.5,15,40,Graphic Design Institute,266283.0,Healthy
+5,44,Developer joke mug - there are 10 types of people in the world (White),12,13.0,76861,74947,4.5,15,40,Graphic Design Institute,345874.5,Healthy
+5,45,Developer joke mug - there are 10 types of people in the world (Black),12,13.0,54430,53140,4.5,15,40,Graphic Design Institute,244935.0,Healthy
+5,46,Developer joke mug - a foo walks into a bar (White),12,13.0,85243,83222,4.5,15,40,Graphic Design Institute,383593.5,Healthy
+5,47,Developer joke mug - a foo walks into a bar (Black),12,13.0,57652,56273,4.5,15,40,Graphic Design Institute,259434.0,Healthy
+5,48,Developer joke mug - this code was generated by a tool (White),12,13.0,65779,64176,4.5,15,40,Graphic Design Institute,296005.5,Healthy
+5,49,Developer joke mug - this code was generated by a tool (Black),12,13.0,51545,50253,4.5,15,40,Graphic Design Institute,231952.5,Healthy
+5,50,Developer joke mug - old C developers never die (White),12,13.0,81085,79076,4.5,15,40,Graphic Design Institute,364882.5,Healthy
+5,51,Developer joke mug - old C developers never die (Black),12,13.0,47656,46445,4.5,15,40,Graphic Design Institute,214452.0,Healthy
+5,52,IT joke mug - keyboard not found … press F1 to continue (White),12,13.0,51289,49996,4.5,15,40,Graphic Design Institute,230800.5,Healthy
+5,53,IT joke mug - keyboard not found … press F1 to continue (Black),12,13.0,58061,56601,4.5,15,40,Graphic Design Institute,261274.5,Healthy
+5,54,IT joke mug - that behavior is by design (White),12,13.0,95786,93497,4.5,15,40,Graphic Design Institute,431037.0,Healthy
+5,55,IT joke mug - that behavior is by design (Black),12,13.0,83130,81127,4.5,15,40,Graphic Design Institute,374085.0,Healthy
+5,56,IT joke mug - hardware: part of the computer that can be kicked (White),12,13.0,59403,57960,4.5,15,40,Graphic Design Institute,267313.5,Healthy
+5,57,IT joke mug - hardware: part of the computer that can be kicked (Black),12,13.0,72743,70989,4.5,15,40,Graphic Design Institute,327343.5,Healthy
+10,58,RC toy sedan car with remote control (Black) 1/50 scale,14,25.0,174043,169781,12.5,20,100,Northwind Electric Cars,2175537.5,Healthy
+10,59,RC toy sedan car with remote control (Red) 1/50 scale,14,25.0,190946,186270,12.5,20,100,Northwind Electric Cars,2386825.0,Healthy
+10,60,RC toy sedan car with remote control (Blue) 1/50 scale,14,25.0,165484,161392,12.5,20,100,Northwind Electric Cars,2068550.0,Healthy
+10,61,RC toy sedan car with remote control (Green) 1/50 scale,14,25.0,163823,159729,12.5,20,100,Northwind Electric Cars,2047787.5,Healthy
+10,62,RC toy sedan car with remote control (Yellow) 1/50 scale,14,25.0,180856,176339,12.5,20,100,Northwind Electric Cars,2260700.0,Healthy
+10,63,RC toy sedan car with remote control (Pink) 1/50 scale,14,25.0,190886,186159,12.5,20,100,Northwind Electric Cars,2386075.0,Healthy
+10,64,RC vintage American toy coupe with remote control (Red) 1/50 scale,14,30.0,213248,208012,15.0,20,100,Northwind Electric Cars,3198720.0,Healthy
+10,65,RC vintage American toy coupe with remote control (Black) 1/50 scale,14,30.0,164183,160108,15.0,20,100,Northwind Electric Cars,2462745.0,Healthy
+10,66,RC big wheel monster truck with remote control (Black) 1/50 scale,14,45.0,172525,168159,15.5,20,100,Northwind Electric Cars,2674137.5,Healthy
+10,67,Ride on toy sedan car (Black) 1/12 scale,14,230.0,93588,91282,145.0,10,50,Northwind Electric Cars,1.357026E7,Healthy
+10,68,Ride on toy sedan car (Red) 1/12 scale,14,230.0,90953,88735,145.0,10,50,Northwind Electric Cars,1.3188185E7,Healthy
+10,69,Ride on toy sedan car (Blue) 1/12 scale,14,230.0,96791,94441,145.0,10,50,Northwind Electric Cars,1.4034695E7,Healthy
+10,70,Ride on toy sedan car (Green) 1/12 scale,14,230.0,83287,81218,145.0,10,50,Northwind Electric Cars,1.2076615E7,Healthy
+10,71,Ride on toy sedan car (Yellow) 1/12 scale,14,230.0,112020,109296,145.0,10,50,Northwind Electric Cars,1.62429E7,Healthy
+10,72,Ride on toy sedan car (Pink) 1/12 scale,14,230.0,116147,113273,145.0,10,50,Northwind Electric Cars,1.6841315E7,Healthy
+10,73,Ride on vintage American toy coupe (Red) 1/12 scale,14,285.0,106477,103789,155.0,10,50,Northwind Electric Cars,1.6503935E7,Healthy
+10,74,Ride on vintage American toy coupe (Black) 1/12 scale,14,285.0,80341,78368,155.0,10,50,Northwind Electric Cars,1.2452855E7,Healthy
+10,75,Ride on big wheel monster truck (Black) 1/12 scale,14,345.0,80823,78776,205.0,10,50,Northwind Electric Cars,1.6568715E7,Healthy
+4,76,"\"The Gu\" red shirt XML tag t-shirt (White) 3XS",7,18.0,129929,127169,7.0,5,20,"Fabrikam, Inc.",909503.0,Healthy
+4,77,"\"The Gu\" red shirt XML tag t-shirt (White) XXS",7,18.0,27,15,7.0,5,20,"Fabrikam, Inc.",189.0,Healthy
+4,78,"\"The Gu\" red shirt XML tag t-shirt (White) XS",7,18.0,16,28,7.0,5,20,"Fabrikam, Inc.",112.0,Below Target Stock
+4,79,"\"The Gu\" red shirt XML tag t-shirt (White) S",7,18.0,24895,24871,7.0,5,20,"Fabrikam, Inc.",174265.0,Healthy
+4,80,"\"The Gu\" red shirt XML tag t-shirt (White) M",7,18.0,20,8,7.0,5,20,"Fabrikam, Inc.",140.0,Healthy
+4,81,"\"The Gu\" red shirt XML tag t-shirt (White) L",7,18.0,106773,103977,7.0,5,20,"Fabrikam, Inc.",747411.0,Healthy
+4,82,"\"The Gu\" red shirt XML tag t-shirt (White) XL",7,18.0,6706,7254,7.5,5,20,"Fabrikam, Inc.",50295.0,Healthy
+4,83,"\"The Gu\" red shirt XML tag t-shirt (White) XXL",7,18.0,224185,218581,7.5,5,20,"Fabrikam, Inc.",1681387.5,Healthy
+4,84,"\"The Gu\" red shirt XML tag t-shirt (White) 3XL",7,18.0,5439,5871,8.0,5,20,"Fabrikam, Inc.",43512.0,Healthy
+4,85,"\"The Gu\" red shirt XML tag t-shirt (White) 4XL",7,18.0,56210,54554,8.0,5,20,"Fabrikam, Inc.",449680.0,Healthy
+4,86,"\"The Gu\" red shirt XML tag t-shirt (White) 5XL",7,18.0,3,15,8.0,5,20,"Fabrikam, Inc.",24.0,Below Reorder Level
+4,87,"\"The Gu\" red shirt XML tag t-shirt (White) 6XL",7,18.0,53392,52048,8.0,5,20,"Fabrikam, Inc.",427136.0,Healthy
+4,88,"\"The Gu\" red shirt XML tag t-shirt (White) 7XL",7,18.0,148350,145218,8.5,5,20,"Fabrikam, Inc.",1260975.0,Healthy
+4,89,"\"The Gu\" red shirt XML tag t-shirt (Black) 3XS",7,18.0,81703,79687,7.0,5,20,"Fabrikam, Inc.",571921.0,Healthy
+4,90,"\"The Gu\" red shirt XML tag t-shirt (Black) XXS",7,18.0,75663,74523,7.0,5,20,"Fabrikam, Inc.",529641.0,Healthy
+4,91,"\"The Gu\" red shirt XML tag t-shirt (Black) XS",7,18.0,76373,75125,7.0,5,20,"Fabrikam, Inc.",534611.0,Healthy
+4,92,"\"The Gu\" red shirt XML tag t-shirt (Black) S",7,18.0,82253,79805,7.0,5,20,"Fabrikam, Inc.",575771.0,Healthy
+4,93,"\"The Gu\" red shirt XML tag t-shirt (Black) M",7,18.0,277914,271398,7.0,5,20,"Fabrikam, Inc.",1945398.0,Healthy
+4,94,"\"The Gu\" red shirt XML tag t-shirt (Black) L",7,18.0,157255,153163,7.0,5,20,"Fabrikam, Inc.",1100785.0,Healthy
+4,95,"\"The Gu\" red shirt XML tag t-shirt (Black) XL",7,18.0,48,12,7.5,5,20,"Fabrikam, Inc.",360.0,Healthy
+4,96,"\"The Gu\" red shirt XML tag t-shirt (Black) XXL",7,18.0,402445,392305,7.5,5,20,"Fabrikam, Inc.",3018337.5,Healthy
+4,97,"\"The Gu\" red shirt XML tag t-shirt (Black) 3XL",7,18.0,525771,512667,8.0,5,20,"Fabrikam, Inc.",4206168.0,Healthy
+4,98,"\"The Gu\" red shirt XML tag t-shirt (Black) 4XL",7,18.0,25,1,8.0,5,20,"Fabrikam, Inc.",200.0,Healthy
+4,99,"\"The Gu\" red shirt XML tag t-shirt (Black) 5XL",7,18.0,282132,275232,8.0,5,20,"Fabrikam, Inc.",2257056.0,Healthy
+4,100,"\"The Gu\" red shirt XML tag t-shirt (Black) 6XL",7,18.0,277863,270723,8.0,5,20,"Fabrikam, Inc.",2222904.0,Healthy
+4,101,"\"The Gu\" red shirt XML tag t-shirt (Black) 7XL",7,18.0,51036,50232,8.5,5,20,"Fabrikam, Inc.",433806.0,Healthy
+4,102,Alien officer hoodie (Black) XL,12,35.0,6702,6584,17.0,5,10,"Fabrikam, Inc.",113934.0,Healthy
+4,103,Alien officer hoodie (Black) XXL,12,35.0,13020,12699,17.0,5,10,"Fabrikam, Inc.",221340.0,Healthy
+4,104,Alien officer hoodie (Black) 3XL,12,35.0,14596,14233,17.0,5,10,"Fabrikam, Inc.",248132.0,Healthy
+4,105,Alien officer hoodie (Black) 4XL,12,35.0,23213,22601,17.0,5,10,"Fabrikam, Inc.",394621.0,Healthy
+4,106,Alien officer hoodie (Black) 5XL,12,35.0,10874,10628,17.0,5,10,"Fabrikam, Inc.",184858.0,Healthy
+4,107,Superhero action jacket (Blue) 3XS,12,25.0,10843,10568,19.0,5,10,"Fabrikam, Inc.",206017.0,Healthy
+4,108,Superhero action jacket (Blue) XXS,12,25.0,6342,6229,19.0,5,10,"Fabrikam, Inc.",120498.0,Healthy
+4,109,Superhero action jacket (Blue) XS,12,25.0,27052,26392,19.0,5,10,"Fabrikam, Inc.",513988.0,Healthy
+4,110,Superhero action jacket (Blue) S,12,25.0,19426,19004,19.0,5,10,"Fabrikam, Inc.",369094.0,Healthy
+4,111,Superhero action jacket (Blue) M,12,30.0,8498,8304,22.0,5,10,"Fabrikam, Inc.",186956.0,Healthy
+4,112,Superhero action jacket (Blue) L,12,30.0,11076,10807,22.0,5,10,"Fabrikam, Inc.",243672.0,Healthy
+4,113,Superhero action jacket (Blue) XL,12,30.0,7057,6865,22.0,5,10,"Fabrikam, Inc.",155254.0,Healthy
+4,114,Superhero action jacket (Blue) XXL,12,30.0,6971,6763,22.0,5,10,"Fabrikam, Inc.",153362.0,Healthy
+4,115,Superhero action jacket (Blue) 3XL,12,34.0,16909,16517,24.0,5,10,"Fabrikam, Inc.",405816.0,Healthy
+4,116,Superhero action jacket (Blue) 4XL,12,34.0,10988,10689,24.0,5,10,"Fabrikam, Inc.",263712.0,Healthy
+4,117,Superhero action jacket (Blue) 5XL,12,34.0,14824,14434,24.0,5,10,"Fabrikam, Inc.",355776.0,Healthy
+4,118,Dinosaur battery-powered slippers (Green) S,12,32.0,58218,56838,8.0,10,30,"Fabrikam, Inc.",465744.0,Healthy
+4,119,Dinosaur battery-powered slippers (Green) M,12,32.0,49638,48459,8.0,10,30,"Fabrikam, Inc.",397104.0,Healthy
+4,120,Dinosaur battery-powered slippers (Green) L,12,32.0,68104,66446,8.0,10,30,"Fabrikam, Inc.",544832.0,Healthy
+4,121,Dinosaur battery-powered slippers (Green) XL,12,32.0,39597,38679,8.5,10,30,"Fabrikam, Inc.",336574.5,Healthy
+4,122,Ogre battery-powered slippers (Green) S,12,32.0,38905,37924,8.0,10,30,"Fabrikam, Inc.",311240.0,Healthy
+4,123,Ogre battery-powered slippers (Green) M,12,32.0,45839,44709,8.0,10,30,"Fabrikam, Inc.",366712.0,Healthy
+4,124,Ogre battery-powered slippers (Green) L,12,32.0,40953,39935,8.0,10,30,"Fabrikam, Inc.",327624.0,Healthy
+4,125,Ogre battery-powered slippers (Green) XL,12,32.0,39732,38726,8.5,10,30,"Fabrikam, Inc.",337722.0,Healthy
+4,126,Plush shark slippers (Gray) S,12,32.0,44071,43012,8.0,10,30,"Fabrikam, Inc.",352568.0,Healthy
+4,127,Plush shark slippers (Gray) M,12,32.0,41393,40386,8.0,10,30,"Fabrikam, Inc.",331144.0,Healthy
+4,128,Plush shark slippers (Gray) L,12,32.0,64026,62435,8.0,10,30,"Fabrikam, Inc.",512208.0,Healthy
+4,129,Plush shark slippers (Gray) XL,12,32.0,49855,48640,8.5,10,30,"Fabrikam, Inc.",423767.5,Healthy
+4,130,Furry gorilla with big eyes slippers (Black) S,12,32.0,60311,58828,8.0,10,30,"Fabrikam, Inc.",482488.0,Healthy
+4,131,Furry gorilla with big eyes slippers (Black) M,12,32.0,37392,36517,8.0,10,30,"Fabrikam, Inc.",299136.0,Healthy
+4,132,Furry gorilla with big eyes slippers (Black) L,12,32.0,43436,42372,8.0,10,30,"Fabrikam, Inc.",347488.0,Healthy
+4,133,Furry gorilla with big eyes slippers (Black) XL,12,32.0,56220,54892,8.5,10,30,"Fabrikam, Inc.",477870.0,Healthy
+4,134,Animal with big feet slippers (Brown) S,12,32.0,41994,40941,8.0,10,30,"Fabrikam, Inc.",335952.0,Healthy
+4,135,Animal with big feet slippers (Brown) M,12,32.0,37481,36567,8.0,10,30,"Fabrikam, Inc.",299848.0,Healthy
+4,136,Animal with big feet slippers (Brown) L,12,32.0,39284,38336,8.0,10,30,"Fabrikam, Inc.",314272.0,Healthy
+4,137,Animal with big feet slippers (Brown) XL,12,32.0,45624,44519,8.5,10,30,"Fabrikam, Inc.",387804.0,Healthy
+4,138,Furry animal socks (Pink) S,12,5.0,501745,489469,1.5,20,100,"Fabrikam, Inc.",752617.5,Healthy
+4,139,Furry animal socks (Pink) M,12,5.0,126418,123058,1.5,20,100,"Fabrikam, Inc.",189627.0,Healthy
+4,140,Furry animal socks (Pink) L,12,5.0,570360,556908,1.5,20,100,"Fabrikam, Inc.",855540.0,Healthy
+4,141,Furry animal socks (Pink) XL,12,5.0,328315,320227,1.5,20,100,"Fabrikam, Inc.",492472.5,Healthy
+4,142,Halloween zombie mask (Light Brown) S,12,18.0,323812,316168,19.0,12,150,"Fabrikam, Inc.",6152428.0,Healthy
+4,143,Halloween zombie mask (Light Brown) M,12,18.0,378187,368623,19.0,12,150,"Fabrikam, Inc.",7185553.0,Healthy
+4,144,Halloween zombie mask (Light Brown) L,12,18.0,379166,369698,19.0,12,150,"Fabrikam, Inc.",7204154.0,Healthy
+4,145,Halloween zombie mask (Light Brown) XL,12,18.0,248519,242015,19.0,12,150,"Fabrikam, Inc.",4721861.0,Healthy
+4,146,Halloween skull mask (Gray) S,12,18.0,327221,319481,15.0,12,150,"Fabrikam, Inc.",4908315.0,Healthy
+4,147,Halloween skull mask (Gray) M,12,18.0,354456,345708,15.0,12,150,"Fabrikam, Inc.",5316840.0,Healthy
+4,148,Halloween skull mask (Gray) L,12,18.0,274041,267057,15.0,12,150,"Fabrikam, Inc.",4110615.0,Healthy
+4,149,Halloween skull mask (Gray) XL,12,18.0,229551,223599,15.0,12,150,"Fabrikam, Inc.",3443265.0,Healthy
+2,150,Pack of 12 action figures (variety),2,16.0,31743,30952,5.5,5,20,"Contoso, Ltd.",174586.5,Healthy
+2,151,Pack of 12 action figures (male),2,16.0,37881,36962,5.5,5,20,"Contoso, Ltd.",208345.5,Healthy
+2,152,Pack of 12 action figures (female),2,16.0,31300,30489,5.5,5,20,"Contoso, Ltd.",172150.0,Healthy
+7,153,Small sized bubblewrap roll 10m,14,4.5,168635,164905,2.2,20,50,"Litware, Inc.",370997.0,Healthy
+7,154,Medium sized bubblewrap roll 20m,14,20.0,105320,103270,10.0,20,50,"Litware, Inc.",1053200.0,Healthy
+7,155,Large sized bubblewrap roll 50m,14,24.0,440171,428681,13.0,20,50,"Litware, Inc.",5722223.0,Healthy
+7,156,10 mm Double sided bubble wrap 10m,14,15.0,172675,168195,7.5,20,50,"Litware, Inc.",1295062.5,Healthy
+7,157,10 mm Double sided bubble wrap 20m,14,30.0,46925,46155,14.0,20,50,"Litware, Inc.",656950.0,Healthy
+7,158,10 mm Double sided bubble wrap 50m,14,105.0,26193,25703,56.0,20,50,"Litware, Inc.",1466808.0,Healthy
+7,159,20 mm Double sided bubble wrap 10m,14,18.0,48746,47736,8.0,20,50,"Litware, Inc.",389968.0,Healthy
+7,160,20 mm Double sided bubble wrap 20m,14,33.0,250461,244121,15.0,20,50,"Litware, Inc.",3756915.0,Healthy
+7,161,20 mm Double sided bubble wrap 50m,14,108.0,188962,184422,16.0,20,50,"Litware, Inc.",3023392.0,Healthy
+7,162,32 mm Double sided bubble wrap 10m,14,22.0,269785,263455,9.9,20,50,"Litware, Inc.",2670871.5,Healthy
+7,163,32 mm Double sided bubble wrap 20m,14,37.0,108019,105389,14.0,20,50,"Litware, Inc.",1512266.0,Healthy
+7,164,32 mm Double sided bubble wrap 50m,14,112.0,68906,67356,59.0,20,50,"Litware, Inc.",4065454.0,Healthy
+7,165,10 mm Anti static bubble wrap (Blue) 10m,14,26.0,187313,182723,17.0,20,50,"Litware, Inc.",3184321.0,Healthy
+7,166,10 mm Anti static bubble wrap (Blue) 20m,14,42.0,149668,146308,23.0,20,50,"Litware, Inc.",3442364.0,Healthy
+7,167,10 mm Anti static bubble wrap (Blue) 50m,14,99.0,308519,301429,45.0,20,50,"Litware, Inc.",1.3883355E7,Healthy
+7,168,20 mm Anti static bubble wrap (Blue) 10m,14,29.0,112946,109736,12.0,20,50,"Litware, Inc.",1355352.0,Healthy
+7,169,20 mm Anti static bubble wrap (Blue) 20m,14,45.0,68707,67267,21.0,20,50,"Litware, Inc.",1442847.0,Healthy
+7,170,20 mm Anti static bubble wrap (Blue) 50m,14,102.0,274265,267845,55.0,20,50,"Litware, Inc.",1.5084575E7,Healthy
+7,171,32 mm Anti static bubble wrap (Blue) 10m,14,32.0,128136,125016,16.0,20,50,"Litware, Inc.",2050176.0,Healthy
+7,172,32 mm Anti static bubble wrap (Blue) 20m,14,48.0,291347,284067,23.0,20,50,"Litware, Inc.",6700981.0,Healthy
+7,173,32 mm Anti static bubble wrap (Blue) 50m,14,105.0,103958,101188,47.0,20,50,"Litware, Inc.",4886026.0,Healthy
+7,174,Bubblewrap dispenser (Black) 1.5m,14,240.0,8879,8702,110.0,2,3,"Litware, Inc.",976690.0,Healthy
+7,175,Bubblewrap dispenser (Blue) 1.5m,14,240.0,15106,14697,110.0,2,3,"Litware, Inc.",1661660.0,Healthy
+7,176,Bubblewrap dispenser (Red) 1.5m,14,240.0,41251,40230,110.0,2,3,"Litware, Inc.",4537610.0,Healthy
+7,177,Shipping carton (Brown) 413x285x187mm,14,1.05,58292,57592,0.55,50,100,"Litware, Inc.",32060.6,Healthy
+7,178,Shipping carton (Brown) 500x310x310mm,14,2.55,117043,114368,1.1,50,100,"Litware, Inc.",128747.3,Healthy
+7,179,Shipping carton (Brown) 229x229x229mm,14,1.05,214030,209130,0.55,50,100,"Litware, Inc.",117716.5,Healthy
+7,180,Shipping carton (Brown) 279x254x217mm,14,1.11,318572,311847,0.6,50,100,"Litware, Inc.",191143.2,Healthy
+7,181,Shipping carton (Brown) 356x229x229mm,14,1.14,64432,65282,0.56,50,100,"Litware, Inc.",36081.92,Healthy
+7,182,Shipping carton (Brown) 457x279x279mm,14,1.28,326007,317357,0.6,50,100,"Litware, Inc.",195604.2,Healthy
+7,183,Shipping carton (Brown) 480x270x320mm,14,2.74,62224,62149,1.2,50,100,"Litware, Inc.",74668.8,Healthy
+7,184,Shipping carton (Brown) 305x305x305mm,14,3.5,38,38,1.9,50,100,"Litware, Inc.",72.2,Below Reorder Level
+7,185,Shipping carton (Brown) 356x356x279mm,14,2.04,723037,706837,1.05,50,100,"Litware, Inc.",759188.85,Healthy
+7,186,Shipping carton (Brown) 457x457x457mm,14,2.1,422709,412434,1.1,50,100,"Litware, Inc.",464979.9,Healthy
+7,187,Express post box 5kg (White) 350x280x130mm,14,0.95,1034169,1009444,0.45,50,100,"Litware, Inc.",465376.05,Healthy
+7,188,3 kg Courier post bag (White) 300x190x95mm,14,0.66,208903,204003,0.36,50,100,"Litware, Inc.",75205.08,Healthy
+7,189,Clear packaging tape 48mmx75m,14,2.9,324375,316731,1.7,20,50,"Litware, Inc.",551437.5,Healthy
+7,190,Clear packaging tape 48mmx100m,14,3.5,50246,48746,1.8,20,50,"Litware, Inc.",90442.8,Healthy
+7,191,Black and orange fragile despatch tape 48mmx75m,14,3.7,686530,668962,1.8,20,50,"Litware, Inc.",1235754.0,Healthy
+7,192,Black and orange fragile despatch tape 48mmx100m,14,4.1,618169,604525,2.3,20,50,"Litware, Inc.",1421788.7,Healthy
+7,193,Black and orange glass with care despatch tape 48mmx75m,14,3.7,50,74,1.6,20,50,"Litware, Inc.",80.0,Healthy
+7,194,Black and orange glass with care despatch tape  48mmx100m,14,4.1,204993,200529,2.0,20,50,"Litware, Inc.",409986.0,Healthy
+7,195,Black and orange handle with care despatch tape  48mmx75m,14,3.7,59592,57648,1.3,20,50,"Litware, Inc.",77469.6,Healthy
+7,196,Black and orange handle with care despatch tape  48mmx100m,14,4.1,654741,638949,2.0,20,50,"Litware, Inc.",1309482.0,Healthy
+7,197,Black and orange this way up despatch tape 48mmx75m,14,3.7,263108,255716,1.7,20,50,"Litware, Inc.",447283.6,Healthy
+7,198,Black and orange this way up despatch tape  48mmx100m,14,4.1,54862,54454,1.95,20,50,"Litware, Inc.",106980.9,Healthy
+7,199,Black and yellow heavy despatch tape  48mmx75m,14,3.7,5447,4991,1.5,20,50,"Litware, Inc.",8170.5,Healthy
+7,200,Black and yellow heavy despatch tape 48mmx100m,14,4.1,56445,57069,2.4,20,50,"Litware, Inc.",135468.0,Healthy
+7,201,Red and white urgent despatch tape 48mmx75m,14,3.7,153241,148369,1.6,20,50,"Litware, Inc.",245185.6,Healthy
+7,202,Red and white urgent  heavy despatch tape  48mmx100m,14,4.1,68654,68606,2.05,20,50,"Litware, Inc.",140740.7,Healthy
+7,203,Tape dispenser (Black),20,32.0,4253,4643,17.0,20,30,"Litware, Inc.",72301.0,Healthy
+7,204,Tape dispenser (Red),20,32.0,24,24,17.0,20,30,"Litware, Inc.",408.0,Below Target Stock
+7,205,Tape dispenser (Blue),20,32.0,169152,165562,17.0,20,30,"Litware, Inc.",2875584.0,Healthy
+7,206,Permanent marker black 5mm nib (Black) 5mm,14,2.7,306414,299778,1.7,50,200,"Litware, Inc.",520903.8,Healthy
+7,207,Permanent marker blue 5mm nib (Blue) 5mm,14,2.7,250156,244504,1.7,50,200,"Litware, Inc.",425265.2,Healthy
+7,208,Permanent marker red 5mm nib (Red) 5mm,14,2.7,251435,245531,1.7,50,200,"Litware, Inc.",427439.5,Healthy
+7,209,Packing knife with metal insert blade (Yellow) 9mm,14,1.89,104161,101691,0.9,20,50,"Litware, Inc.",93744.9,Healthy
+7,210,Packing knife with metal insert blade (Yellow) 18mm,14,2.4,128179,125214,1.2,20,50,"Litware, Inc.",153814.8,Healthy
+7,211,Small 9mm replacement blades 9mm,14,4.1,273217,266757,2.6,20,50,"Litware, Inc.",710364.2,Healthy
+7,212,Large  replacement blades 18mm,14,4.3,248979,243069,2.05,20,50,"Litware, Inc.",510406.95,Healthy
+7,213,Air cushion film 200mmx100mm 325m,14,87.0,20946,20443,35.0,20,30,"Litware, Inc.",733110.0,Healthy
+7,214,Air cushion film 200mmx200mm 325m,14,90.0,16642,16226,54.0,20,30,"Litware, Inc.",898668.0,Healthy
+7,215,Air cushion machine (Blue),20,1899.0,12530,12296,1140.0,1,2,"Litware, Inc.",1.42842E7,Healthy
+7,216,Void fill 100 L bag (White) 100L,14,12.5,47902,47472,6.0,10,40,"Litware, Inc.",287412.0,Healthy
+7,217,Void fill 200 L bag (White) 200L,14,25.0,128916,126526,16.0,10,40,"Litware, Inc.",2062656.0,Healthy
+7,218,Void fill 300 L bag (White) 300L,14,37.5,107072,104442,18.0,10,40,"Litware, Inc.",1927296.0,Healthy
+7,219,Void fill 400 L bag (White) 400L,14,50.0,108124,106114,26.0,10,40,"Litware, Inc.",2811224.0,Healthy
+1,220,Novelty chilli chocolates 250g,3,8.55,90360,71112,4.75,240,500,A Datum Corporation,429210.0,Healthy
+1,221,Novelty chilli chocolates 500g,3,14.5,48228,38748,8.75,120,250,A Datum Corporation,421995.0,Healthy
+1,222,Chocolate beetles 250g,3,8.55,69336,56568,4.75,240,500,A Datum Corporation,329346.0,Healthy
+1,223,Chocolate echidnas 250g,3,8.55,74256,58464,4.75,240,500,A Datum Corporation,352716.0,Healthy
+1,224,Chocolate frogs 250g,3,8.55,67488,53136,4.75,240,500,A Datum Corporation,320568.0,Healthy
+1,225,Chocolate sharks 250g,3,8.55,119560,95920,4.75,240,500,A Datum Corporation,567910.0,Healthy
+1,226,White chocolate snow balls 250g,3,8.55,155856,122544,4.75,240,500,A Datum Corporation,740316.0,Healthy
+1,227,White chocolate moon rocks 250g,3,8.55,245352,193848,4.75,240,500,A Datum Corporation,1165422.0,Healthy

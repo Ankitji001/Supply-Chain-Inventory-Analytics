@@ -1,0 +1,228 @@
+StockItemID,StockItemName,ProductSupplierID,SupplierName,TotalIssueQuantity,TotalReceiptQuantity,TotalAdjustmentQuantity,IssueTransactions,ReceiptTransactions,AdjustmentTransactions,NetRecordedMovement
+40,"Developer joke mug - (hip, hip, array) (White)",5,Graphic Design Institute,-6054.0,43.0,0.0,1089,1,0,-6011.0
+38,Developer joke mug - inheritance is the OO way to become wealthy (White),5,Graphic Design Institute,-5612.0,31.0,0.0,1042,1,0,-5581.0
+75,Ride on big wheel monster truck (Black) 1/12 scale,10,Northwind Electric Cars,-5770.0,43.0,0.0,1043,1,1,-5727.0
+144,Halloween zombie mask (Light Brown) L,4,"Fabrikam, Inc.",-64104.0,216.0,-4.0,982,1,1,-63892.0
+214,Air cushion film 200mmx200mm 325m,7,"Litware, Inc.",-6097.0,11.0,0.0,1094,1,0,-6086.0
+152,Pack of 12 action figures (female),2,"Contoso, Ltd.",-5998.0,18.0,0.0,1074,1,0,-5980.0
+78,"\"The Gu\" red shirt XML tag t-shirt (White) XS",4,"Fabrikam, Inc.",-23196.0,1.8709344E7,0.0,562,959,0,1.8686148E7
+219,Void fill 400 L bag (White) 400L,7,"Litware, Inc.",-57430.0,80.0,0.0,1039,1,0,-57350.0
+39,Developer joke mug - inheritance is the OO way to become wealthy (Black),5,Graphic Design Institute,-6111.0,35.0,0.0,1088,1,0,-6076.0
+163,32 mm Double sided bubble wrap 20m,7,"Litware, Inc.",-57530.0,80.0,0.0,1048,1,0,-57450.0
+171,32 mm Anti static bubble wrap (Blue) 10m,7,"Litware, Inc.",-58120.0,90.0,0.0,1048,1,0,-58030.0
+182,Shipping carton (Brown) 457x279x279mm,7,"Litware, Inc.",-139575.0,225.0,0.0,1019,1,0,-139350.0
+29,DBA joke mug - two types of DBAs (Black),5,Graphic Design Institute,-5767.0,42.0,0.0,1045,1,0,-5725.0
+107,Superhero action jacket (Blue) 3XS,4,"Fabrikam, Inc.",-5698.0,8.0,0.0,1061,1,0,-5690.0
+196,Black and orange handle with care despatch tape  48mmx100m,7,"Litware, Inc.",-137880.0,384.0,0.0,1031,1,0,-137496.0
+173,32 mm Anti static bubble wrap (Blue) 50m,7,"Litware, Inc.",-60800.0,80.0,0.0,1085,1,0,-60720.0
+139,Furry animal socks (Pink) M,4,"Fabrikam, Inc.",-71460.0,96.0,0.0,1080,1,0,-71364.0
+190,Clear packaging tape 48mmx100m,7,"Litware, Inc.",-114500.0,80.0,0.0,1031,1,0,-114420.0
+161,20 mm Double sided bubble wrap 50m,7,"Litware, Inc.",-57540.0,200.0,0.0,1059,2,0,-57340.0
+126,Plush shark slippers (Gray) S,4,"Fabrikam, Inc.",-5648.0,24.0,0.0,1034,1,0,-5624.0
+44,Developer joke mug - there are 10 types of people in the world (White),5,Graphic Design Institute,-5952.0,40.0,0.0,1073,1,0,-5912.0
+73,Ride on vintage American toy coupe (Red) 1/12 scale,10,Northwind Electric Cars,-5658.0,55.0,0.0,1020,1,0,-5603.0
+108,Superhero action jacket (Blue) XXS,4,"Fabrikam, Inc.",-6039.0,6.0,0.0,1083,1,0,-6033.0
+42,Developer joke mug - understanding recursion requires understanding recursion (White),5,Graphic Design Institute,-5964.0,33.0,4.0,1076,1,1,-5927.0
+66,RC big wheel monster truck with remote control (Black) 1/50 scale,10,Northwind Electric Cars,-5679.0,88.0,0.0,1065,1,0,-5591.0
+168,20 mm Anti static bubble wrap (Blue) 10m,7,"Litware, Inc.",-52600.0,80.0,0.0,972,1,0,-52520.0
+57,IT joke mug - hardware: part of the computer that can be kicked (Black),5,Graphic Design Institute,-5921.0,38.0,3.0,1084,1,1,-5880.0
+81,"\"The Gu\" red shirt XML tag t-shirt (White) L",4,"Fabrikam, Inc.",-67200.0,84.0,0.0,1026,1,1,-67116.0
+146,Halloween skull mask (Gray) S,4,"Fabrikam, Inc.",-70416.0,192.0,0.0,1076,1,0,-70224.0
+166,10 mm Anti static bubble wrap (Blue) 20m,7,"Litware, Inc.",-57270.0,100.0,0.0,1061,1,0,-57170.0
+181,Shipping carton (Brown) 356x229x229mm,7,"Litware, Inc.",-142525.0,100.0,0.0,1051,1,0,-142425.0
+183,Shipping carton (Brown) 480x270x320mm,7,"Litware, Inc.",-144775.0,100.0,-1.0,1053,1,1,-144676.0
+194,Black and orange glass with care despatch tape  48mmx100m,7,"Litware, Inc.",-142632.0,168.0,0.0,1074,1,0,-142464.0
+59,RC toy sedan car with remote control (Red) 1/50 scale,10,Northwind Electric Cars,-5519.0,95.0,0.0,1000,1,0,-5424.0
+142,Halloween zombie mask (Light Brown) S,4,"Fabrikam, Inc.",-71016.0,192.0,3.0,1044,1,1,-70821.0
+79,"\"The Gu\" red shirt XML tag t-shirt (White) S",4,"Fabrikam, Inc.",-74280.0,48.0,0.0,1099,1,0,-74232.0
+37,Developer joke mug - when your hammer is C++ (Black),5,Graphic Design Institute,-5559.0,33.0,0.0,1019,1,0,-5526.0
+137,Animal with big feet slippers (Brown) XL,4,"Fabrikam, Inc.",-6048.0,25.0,0.0,1108,1,0,-6023.0
+63,RC toy sedan car with remote control (Pink) 1/50 scale,10,Northwind Electric Cars,-5583.0,95.0,0.0,999,1,0,-5488.0
+85,"\"The Gu\" red shirt XML tag t-shirt (White) 4XL",4,"Fabrikam, Inc.",-68052.0,60.0,0.0,1057,1,0,-67992.0
+102,Alien officer hoodie (Black) XL,4,"Fabrikam, Inc.",-5728.0,6.0,0.0,1042,1,0,-5722.0
+16,DBA joke mug - mind if I join you? (White),5,Graphic Design Institute,-6136.0,28.0,0.0,1096,1,0,-6108.0
+24,DBA joke mug - I will get you in order (White),5,Graphic Design Institute,-5585.0,31.0,-10.0,1045,1,2,-5564.0
+52,IT joke mug - keyboard not found … press F1 to continue (White),5,Graphic Design Institute,-5690.0,28.0,0.0,1042,1,0,-5662.0
+25,DBA joke mug - I will get you in order (Black),5,Graphic Design Institute,-5827.0,26.0,0.0,1066,1,0,-5801.0
+169,20 mm Anti static bubble wrap (Blue) 20m,7,"Litware, Inc.",-54860.0,60.0,3.0,994,1,1,-54797.0
+204,Tape dispenser (Red),7,"Litware, Inc.",-23630.0,1.201565E7,-4.0,615,932,1,1.1992016E7
+221,Novelty chilli chocolates 500g,1,A Datum Corporation,-9012.0,228.0,0.0,130,1,0,-8784.0
+128,Plush shark slippers (Gray) L,4,"Fabrikam, Inc.",-5607.0,34.0,0.0,1019,1,0,-5573.0
+100,"\"The Gu\" red shirt XML tag t-shirt (Black) 6XL",4,"Fabrikam, Inc.",-70080.0,168.0,0.0,1048,1,0,-69912.0
+113,Superhero action jacket (Blue) XL,4,"Fabrikam, Inc.",-5373.0,6.0,3.0,995,1,1,-5364.0
+197,Black and orange this way up despatch tape 48mmx75m,7,"Litware, Inc.",-134184.0,192.0,0.0,1036,1,0,-133992.0
+198,Black and orange this way up despatch tape  48mmx100m,7,"Litware, Inc.",-143784.0,96.0,0.0,1080,1,0,-143688.0
+202,Red and white urgent  heavy despatch tape  48mmx100m,7,"Litware, Inc.",-130008.0,96.0,2.0,998,1,1,-129910.0
+117,Superhero action jacket (Blue) 5XL,4,"Fabrikam, Inc.",-5843.0,10.0,0.0,1076,1,0,-5833.0
+136,Animal with big feet slippers (Brown) L,4,"Fabrikam, Inc.",-5785.0,22.0,0.0,1056,1,0,-5763.0
+90,"\"The Gu\" red shirt XML tag t-shirt (Black) XXS",4,"Fabrikam, Inc.",-73104.0,72.0,0.0,1085,1,0,-73032.0
+93,"\"The Gu\" red shirt XML tag t-shirt (Black) M",4,"Fabrikam, Inc.",-69192.0,168.0,0.0,1060,1,0,-69024.0
+227,White chocolate moon rocks 250g,1,A Datum Corporation,-16056.0,1080.0,0.0,117,1,0,-14976.0
+9,USB food flash drive - banana,12,The Phone Company,-5697.0,96.0,-2.0,1061,1,1,-5603.0
+45,Developer joke mug - there are 10 types of people in the world (Black),5,Graphic Design Institute,-5612.0,29.0,0.0,1049,1,0,-5583.0
+62,RC toy sedan car with remote control (Yellow) 1/50 scale,10,Northwind Electric Cars,-5703.0,92.0,0.0,1034,1,0,-5611.0
+35,Developer joke mug - fun was unexpected at this time (Black),5,Graphic Design Institute,-6086.0,40.0,0.0,1099,1,0,-6046.0
+98,"\"The Gu\" red shirt XML tag t-shirt (Black) 4XL",4,"Fabrikam, Inc.",-23244.0,1.8860832E7,-3.0,560,953,1,1.8837585E7
+193,Black and orange glass with care despatch tape 48mmx75m,7,"Litware, Inc.",-58200.0,2.5068888E7,0.0,633,896,0,2.5010688E7
+53,IT joke mug - keyboard not found … press F1 to continue (Black),5,Graphic Design Institute,-5706.0,31.0,0.0,1035,1,0,-5675.0
+154,Medium sized bubblewrap roll 20m,7,"Litware, Inc.",-59840.0,80.0,0.0,1096,1,0,-59760.0
+189,Clear packaging tape 48mmx75m,7,"Litware, Inc.",-158626.0,338.0,0.0,1092,2,0,-158288.0
+125,Ogre battery-powered slippers (Green) XL,4,"Fabrikam, Inc.",-5852.0,22.0,-5.0,1065,1,1,-5835.0
+207,Permanent marker blue 5mm nib (Blue) 5mm,7,"Litware, Inc.",-71928.0,156.0,0.0,1066,1,0,-71772.0
+120,Dinosaur battery-powered slippers (Green) L,4,"Fabrikam, Inc.",-6127.0,36.0,0.0,1123,1,0,-6091.0
+51,Developer joke mug - old C developers never die (Black),5,Graphic Design Institute,-5572.0,26.0,1.0,1034,1,1,-5545.0
+77,"\"The Gu\" red shirt XML tag t-shirt (White) XXS",4,"Fabrikam, Inc.",-23328.0,1.7361552E7,0.0,568,964,0,1.7338224E7
+92,"\"The Gu\" red shirt XML tag t-shirt (Black) S",4,"Fabrikam, Inc.",-66876.0,72.0,0.0,1014,1,0,-66804.0
+94,"\"The Gu\" red shirt XML tag t-shirt (Black) L",4,"Fabrikam, Inc.",-66432.0,108.0,0.0,983,1,0,-66324.0
+109,Superhero action jacket (Blue) XS,4,"Fabrikam, Inc.",-6085.0,16.0,0.0,1080,1,0,-6069.0
+138,Furry animal socks (Pink) S,4,"Fabrikam, Inc.",-69876.0,276.0,0.0,1042,1,0,-69600.0
+23,DBA joke mug - it depends (Black),5,Graphic Design Institute,-5827.0,30.0,0.0,1022,1,0,-5797.0
+191,Black and orange fragile despatch tape 48mmx75m,7,"Litware, Inc.",-207324.0,432.0,0.0,1040,1,0,-206892.0
+1,USB missile launcher (Green),12,The Phone Company,-5869.0,88.0,0.0,1048,1,0,-5781.0
+12,USB food flash drive - donut,12,The Phone Company,-5951.0,101.0,0.0,1089,1,0,-5850.0
+160,20 mm Double sided bubble wrap 20m,7,"Litware, Inc.",-59160.0,150.0,4.0,1110,1,1,-59006.0
+186,Shipping carton (Brown) 457x457x457mm,7,"Litware, Inc.",-144950.0,275.0,0.0,1071,1,0,-144675.0
+203,Tape dispenser (Black),7,"Litware, Inc.",-57700.0,90.0,4.0,1039,2,1,-57606.0
+8,USB food flash drive - dim sum 10 drive variety pack,12,The Phone Company,-5537.0,204.0,0.0,1015,1,0,-5333.0
+74,Ride on vintage American toy coupe (Black) 1/12 scale,10,Northwind Electric Cars,-6110.0,42.0,-3.0,1103,1,1,-6071.0
+131,Furry gorilla with big eyes slippers (Black) M,4,"Fabrikam, Inc.",-5798.0,21.0,0.0,1047,1,0,-5777.0
+220,Novelty chilli chocolates 250g,1,A Datum Corporation,-17136.0,432.0,0.0,134,1,0,-16704.0
+222,Chocolate beetles 250g,1,A Datum Corporation,-20424.0,984.0,0.0,147,2,0,-19440.0
+226,White chocolate snow balls 250g,1,A Datum Corporation,-18408.0,720.0,0.0,150,1,0,-17688.0
+134,Animal with big feet slippers (Brown) S,4,"Fabrikam, Inc.",-5654.0,23.0,0.0,1052,1,0,-5631.0
+70,Ride on toy sedan car (Green) 1/12 scale,10,Northwind Electric Cars,-5646.0,43.0,3.0,1041,1,1,-5600.0
+86,"\"The Gu\" red shirt XML tag t-shirt (White) 5XL",4,"Fabrikam, Inc.",-23268.0,1.8101604E7,0.0,587,957,0,1.8078336E7
+20,DBA joke mug - you might be a DBA if (White),5,Graphic Design Institute,-5733.0,35.0,0.0,1066,1,0,-5698.0
+200,Black and yellow heavy despatch tape 48mmx100m,7,"Litware, Inc.",-142032.0,144.0,0.0,1082,2,0,-141888.0
+71,Ride on toy sedan car (Yellow) 1/12 scale,10,Northwind Electric Cars,-5859.0,57.0,0.0,1063,1,0,-5802.0
+7,USB food flash drive - pizza slice,12,The Phone Company,-5539.0,102.0,-5.0,1028,1,2,-5442.0
+28,DBA joke mug - two types of DBAs (White),5,Graphic Design Institute,-6062.0,29.0,0.0,1102,1,0,-6033.0
+65,RC vintage American toy coupe with remote control (Black) 1/50 scale,10,Northwind Electric Cars,-5919.0,83.0,0.0,1093,1,0,-5836.0
+212,Large  replacement blades 18mm,7,"Litware, Inc.",-60660.0,150.0,0.0,1075,1,0,-60510.0
+127,Plush shark slippers (Gray) M,4,"Fabrikam, Inc.",-5702.0,23.0,0.0,1029,1,0,-5679.0
+153,Small sized bubblewrap roll 10m,7,"Litware, Inc.",-57900.0,110.0,0.0,1061,1,0,-57790.0
+159,20 mm Double sided bubble wrap 10m,7,"Litware, Inc.",-54240.0,50.0,0.0,1003,1,0,-54190.0
+187,Express post box 5kg (White) 350x280x130mm,7,"Litware, Inc.",-149825.0,575.0,0.0,1065,1,0,-149250.0
+135,Animal with big feet slippers (Brown) M,4,"Fabrikam, Inc.",-5625.0,21.0,3.0,1030,1,1,-5601.0
+225,Chocolate sharks 250g,1,A Datum Corporation,-15840.0,552.0,0.0,126,1,0,-15288.0
+150,Pack of 12 action figures (variety),2,"Contoso, Ltd.",-5559.0,18.0,0.0,1029,1,1,-5541.0
+34,Developer joke mug - fun was unexpected at this time (White),5,Graphic Design Institute,-6075.0,35.0,0.0,1100,1,1,-6040.0
+210,Packing knife with metal insert blade (Yellow) 18mm,7,"Litware, Inc.",-27030.0,75.0,0.0,995,1,0,-26955.0
+115,Superhero action jacket (Blue) 3XL,4,"Fabrikam, Inc.",-5879.0,11.0,0.0,1042,1,0,-5868.0
+15,USB food flash drive - dessert 10 drive variety pack,12,The Phone Company,-5884.0,196.0,-2.0,1065,1,1,-5690.0
+54,IT joke mug - that behavior is by design (White),5,Graphic Design Institute,-5647.0,49.0,0.0,1029,1,0,-5598.0
+80,"\"The Gu\" red shirt XML tag t-shirt (White) M",4,"Fabrikam, Inc.",-47100.0,8637912.0,0.0,835,932,0,8590812.0
+88,"\"The Gu\" red shirt XML tag t-shirt (White) 7XL",4,"Fabrikam, Inc.",-75336.0,108.0,0.0,1110,1,0,-75228.0
+41,"Developer joke mug - (hip, hip, array) (Black)",5,Graphic Design Institute,-5741.0,41.0,0.0,1055,1,0,-5700.0
+162,32 mm Double sided bubble wrap 10m,7,"Litware, Inc.",-61280.0,160.0,0.0,1089,1,0,-61120.0
+64,RC vintage American toy coupe with remote control (Red) 1/50 scale,10,Northwind Electric Cars,-5960.0,106.0,0.0,1072,1,0,-5854.0
+72,Ride on toy sedan car (Pink) 1/12 scale,10,Northwind Electric Cars,-5865.0,59.0,0.0,1057,1,0,-5806.0
+116,Superhero action jacket (Blue) 4XL,4,"Fabrikam, Inc.",-5546.0,8.0,0.0,1005,1,0,-5538.0
+87,"\"The Gu\" red shirt XML tag t-shirt (White) 6XL",4,"Fabrikam, Inc.",-70584.0,60.0,0.0,1064,1,0,-70524.0
+199,Black and yellow heavy despatch tape  48mmx75m,7,"Litware, Inc.",-143184.0,1320.0,0.0,1069,9,0,-141864.0
+205,Tape dispenser (Blue),7,"Litware, Inc.",-57920.0,110.0,-5.0,1038,1,1,-57815.0
+67,Ride on toy sedan car (Black) 1/12 scale,10,Northwind Electric Cars,-5688.0,48.0,0.0,1045,1,0,-5640.0
+50,Developer joke mug - old C developers never die (White),5,Graphic Design Institute,-5874.0,42.0,0.0,1074,1,0,-5832.0
+114,Superhero action jacket (Blue) XXL,4,"Fabrikam, Inc.",-5404.0,6.0,0.0,1037,1,0,-5398.0
+130,Furry gorilla with big eyes slippers (Black) S,4,"Fabrikam, Inc.",-5816.0,32.0,0.0,1051,1,0,-5784.0
+133,Furry gorilla with big eyes slippers (Black) XL,4,"Fabrikam, Inc.",-5782.0,30.0,0.0,1035,1,0,-5752.0
+27,DBA joke mug - SELECT caffeine FROM mug (Black),5,Graphic Design Institute,-5471.0,26.0,3.0,1035,1,1,-5442.0
+112,Superhero action jacket (Blue) L,4,"Fabrikam, Inc.",-5464.0,8.0,0.0,1027,1,0,-5456.0
+151,Pack of 12 action figures (male),2,"Contoso, Ltd.",-5638.0,21.0,0.0,1026,1,0,-5617.0
+76,"\"The Gu\" red shirt XML tag t-shirt (White) 3XS",4,"Fabrikam, Inc.",-68892.0,96.0,0.0,1040,1,0,-68796.0
+165,10 mm Anti static bubble wrap (Blue) 10m,7,"Litware, Inc.",-61000.0,120.0,0.0,1104,1,0,-60880.0
+6,USB food flash drive - hot dog,12,The Phone Company,-5573.0,98.0,0.0,1040,1,0,-5475.0
+36,Developer joke mug - when your hammer is C++ (White),5,Graphic Design Institute,-5824.0,27.0,0.0,1079,1,0,-5797.0
+46,Developer joke mug - a foo walks into a bar (White),5,Graphic Design Institute,-5632.0,44.0,0.0,1034,1,0,-5588.0
+208,Permanent marker red 5mm nib (Red) 5mm,7,"Litware, Inc.",-69144.0,156.0,0.0,1040,1,0,-68988.0
+96,"\"The Gu\" red shirt XML tag t-shirt (Black) XXL",4,"Fabrikam, Inc.",-68616.0,228.0,0.0,1036,1,0,-68388.0
+211,Small 9mm replacement blades 9mm,7,"Litware, Inc.",-57050.0,160.0,0.0,1048,1,0,-56890.0
+216,Void fill 100 L bag (White) 100L,7,"Litware, Inc.",-55320.0,50.0,0.0,1038,1,0,-55270.0
+13,USB food flash drive - shrimp cocktail,12,The Phone Company,-6204.0,99.0,0.0,1117,1,0,-6105.0
+201,Red and white urgent despatch tape 48mmx75m,7,"Litware, Inc.",-143304.0,144.0,0.0,1063,1,0,-143160.0
+17,DBA joke mug - mind if I join you? (Black),5,Graphic Design Institute,-5402.0,33.0,0.0,1012,1,0,-5369.0
+11,USB food flash drive - cookie,12,The Phone Company,-5762.0,102.0,0.0,1041,1,0,-5660.0
+157,10 mm Double sided bubble wrap 20m,7,"Litware, Inc.",-55810.0,50.0,0.0,1012,1,0,-55760.0
+206,Permanent marker black 5mm nib (Black) 5mm,7,"Litware, Inc.",-66120.0,180.0,0.0,994,1,0,-65940.0
+121,Dinosaur battery-powered slippers (Green) XL,4,"Fabrikam, Inc.",-5987.0,22.0,-4.0,1053,1,1,-5969.0
+155,Large sized bubblewrap roll 50m,7,"Litware, Inc.",-54030.0,240.0,0.0,1003,1,0,-53790.0
+132,Furry gorilla with big eyes slippers (Black) L,4,"Fabrikam, Inc.",-5943.0,24.0,4.0,1073,1,1,-5915.0
+14,USB food flash drive - fortune cookie,12,The Phone Company,-5827.0,97.0,0.0,1072,1,0,-5730.0
+18,DBA joke mug - daaaaaa-ta (White),5,Graphic Design Institute,-6014.0,46.0,0.0,1072,1,0,-5968.0
+19,DBA joke mug - daaaaaa-ta (Black),5,Graphic Design Institute,-5724.0,36.0,0.0,1057,1,0,-5688.0
+26,DBA joke mug - SELECT caffeine FROM mug (White),5,Graphic Design Institute,-5797.0,33.0,0.0,1059,1,0,-5764.0
+82,"\"The Gu\" red shirt XML tag t-shirt (White) XL",4,"Fabrikam, Inc.",-67680.0,36.0,-4.0,1016,1,1,-67648.0
+188,3 kg Courier post bag (White) 300x190x95mm,7,"Litware, Inc.",-152375.0,175.0,0.0,1077,1,0,-152200.0
+122,Ogre battery-powered slippers (Green) S,4,"Fabrikam, Inc.",-5924.0,22.0,0.0,1070,1,0,-5902.0
+143,Halloween zombie mask (Light Brown) M,4,"Fabrikam, Inc.",-67008.0,216.0,0.0,1017,1,0,-66792.0
+224,Chocolate frogs 250g,1,A Datum Corporation,-14976.0,336.0,0.0,117,1,0,-14640.0
+184,Shipping carton (Brown) 305x305x305mm,7,"Litware, Inc.",-110075.0,1.1389775E7,0.0,891,566,0,1.12797E7
+32,Developer joke mug - that's a hardware problem (White),5,Graphic Design Institute,-6085.0,26.0,0.0,1095,1,0,-6059.0
+21,DBA joke mug - you might be a DBA if (Black),5,Graphic Design Institute,-5845.0,36.0,-9.0,1072,1,2,-5818.0
+69,Ride on toy sedan car (Blue) 1/12 scale,10,Northwind Electric Cars,-5881.0,50.0,0.0,1069,1,0,-5831.0
+104,Alien officer hoodie (Black) 3XL,4,"Fabrikam, Inc.",-6121.0,10.0,0.0,1123,1,0,-6111.0
+55,IT joke mug - that behavior is by design (Black),5,Graphic Design Institute,-5880.0,43.0,-5.0,1071,1,1,-5842.0
+30,Developer joke mug - Oct 31 = Dec 25 (White),5,Graphic Design Institute,-5718.0,27.0,0.0,1028,1,0,-5691.0
+97,"\"The Gu\" red shirt XML tag t-shirt (Black) 3XL",4,"Fabrikam, Inc.",-69252.0,288.0,0.0,1037,1,0,-68964.0
+105,Alien officer hoodie (Black) 4XL,4,"Fabrikam, Inc.",-5717.0,14.0,0.0,1025,1,0,-5703.0
+3,Office cube periscope (Black),12,The Phone Company,-56160.0,150.0,0.0,1022,1,0,-56010.0
+119,Dinosaur battery-powered slippers (Green) M,4,"Fabrikam, Inc.",-6023.0,27.0,0.0,1075,1,0,-5996.0
+185,Shipping carton (Brown) 356x356x279mm,7,"Litware, Inc.",-152125.0,425.0,0.0,1074,1,0,-151700.0
+174,Bubblewrap dispenser (Black) 1.5m,7,"Litware, Inc.",-5501.0,7.0,0.0,1019,1,0,-5494.0
+215,Air cushion machine (Blue),7,"Litware, Inc.",-5849.0,18.0,0.0,1061,2,0,-5831.0
+111,Superhero action jacket (Blue) M,4,"Fabrikam, Inc.",-6014.0,7.0,0.0,1071,1,0,-6007.0
+68,Ride on toy sedan car (Red) 1/12 scale,10,Northwind Electric Cars,-5788.0,47.0,0.0,1032,1,0,-5741.0
+158,10 mm Double sided bubble wrap 50m,7,"Litware, Inc.",-56600.0,40.0,-4.0,1035,1,1,-56564.0
+48,Developer joke mug - this code was generated by a tool (White),5,Graphic Design Institute,-6044.0,35.0,-2.0,1100,1,1,-6011.0
+2,USB rocket launcher (Gray),12,The Phone Company,-6048.0,83.0,0.0,1078,1,0,-5965.0
+110,Superhero action jacket (Blue) S,4,"Fabrikam, Inc.",-5426.0,12.0,0.0,1005,1,0,-5414.0
+141,Furry animal socks (Pink) XL,4,"Fabrikam, Inc.",-69324.0,192.0,0.0,1052,1,0,-69132.0
+164,32 mm Double sided bubble wrap 50m,7,"Litware, Inc.",-55270.0,60.0,0.0,1004,1,0,-55210.0
+103,Alien officer hoodie (Black) XXL,4,"Fabrikam, Inc.",-5583.0,9.0,0.0,1027,1,0,-5574.0
+4,USB food flash drive - sushi roll,12,The Phone Company,-5826.0,104.0,0.0,1066,1,0,-5722.0
+58,RC toy sedan car with remote control (Black) 1/50 scale,10,Northwind Electric Cars,-5888.0,87.0,0.0,1079,1,0,-5801.0
+47,Developer joke mug - a foo walks into a bar (Black),5,Graphic Design Institute,-5811.0,31.0,0.0,1067,1,0,-5780.0
+22,DBA joke mug - it depends (White),5,Graphic Design Institute,-5922.0,38.0,4.0,1084,1,1,-5880.0
+147,Halloween skull mask (Gray) M,4,"Fabrikam, Inc.",-68040.0,204.0,0.0,1042,1,0,-67836.0
+213,Air cushion film 200mmx100mm 325m,7,"Litware, Inc.",-5975.0,13.0,0.0,1084,1,0,-5962.0
+95,"\"The Gu\" red shirt XML tag t-shirt (Black) XL",4,"Fabrikam, Inc.",-46500.0,9247260.0,0.0,790,962,0,9200760.0
+99,"\"The Gu\" red shirt XML tag t-shirt (Black) 5XL",4,"Fabrikam, Inc.",-65796.0,168.0,0.0,1016,1,0,-65628.0
+149,Halloween skull mask (Gray) XL,4,"Fabrikam, Inc.",-68676.0,144.0,0.0,1035,1,0,-68532.0
+167,10 mm Anti static bubble wrap (Blue) 50m,7,"Litware, Inc.",-63930.0,180.0,0.0,1119,1,0,-63750.0
+172,32 mm Anti static bubble wrap (Blue) 20m,7,"Litware, Inc.",-60420.0,170.0,0.0,1088,1,0,-60250.0
+118,Dinosaur battery-powered slippers (Green) S,4,"Fabrikam, Inc.",-5843.0,31.0,1.0,1058,1,1,-5811.0
+129,Plush shark slippers (Gray) XL,4,"Fabrikam, Inc.",-5814.0,27.0,0.0,1060,1,0,-5787.0
+178,Shipping carton (Brown) 500x310x310mm,7,"Litware, Inc.",-141025.0,125.0,3.0,1050,1,1,-140897.0
+176,Bubblewrap dispenser (Red) 1.5m,7,"Litware, Inc.",-6108.0,23.0,0.0,1100,1,0,-6085.0
+179,Shipping carton (Brown) 229x229x229mm,7,"Litware, Inc.",-146375.0,175.0,-1.0,1065,1,1,-146201.0
+101,"\"The Gu\" red shirt XML tag t-shirt (Black) 7XL",4,"Fabrikam, Inc.",-72636.0,60.0,0.0,1098,1,0,-72576.0
+83,"\"The Gu\" red shirt XML tag t-shirt (White) XXL",4,"Fabrikam, Inc.",-71904.0,216.0,0.0,1080,2,0,-71688.0
+218,Void fill 300 L bag (White) 300L,7,"Litware, Inc.",-57280.0,130.0,0.0,1036,2,0,-57150.0
+33,Developer joke mug - that's a hardware problem (Black),5,Graphic Design Institute,-5956.0,32.0,0.0,1080,1,0,-5924.0
+43,Developer joke mug - understanding recursion requires understanding recursion (Black),5,Graphic Design Institute,-5560.0,32.0,2.0,1055,1,1,-5526.0
+84,"\"The Gu\" red shirt XML tag t-shirt (White) 3XL",4,"Fabrikam, Inc.",-69132.0,36.0,0.0,1067,1,0,-69096.0
+89,"\"The Gu\" red shirt XML tag t-shirt (Black) 3XS",4,"Fabrikam, Inc.",-67428.0,72.0,0.0,1024,1,0,-67356.0
+195,Black and orange handle with care despatch tape  48mmx75m,7,"Litware, Inc.",-139056.0,96.0,0.0,1056,1,0,-138960.0
+209,Packing knife with metal insert blade (Yellow) 9mm,7,"Litware, Inc.",-30350.0,65.0,0.0,1101,1,0,-30285.0
+49,Developer joke mug - this code was generated by a tool (Black),5,Graphic Design Institute,-5617.0,28.0,0.0,1027,1,0,-5589.0
+91,"\"The Gu\" red shirt XML tag t-shirt (Black) XS",4,"Fabrikam, Inc.",-72384.0,72.0,0.0,1095,1,0,-72312.0
+175,Bubblewrap dispenser (Blue) 1.5m,7,"Litware, Inc.",-5486.0,10.0,2.0,1019,1,1,-5474.0
+177,Shipping carton (Brown) 413x285x187mm,7,"Litware, Inc.",-147675.0,425.0,0.0,1061,2,0,-147250.0
+217,Void fill 200 L bag (White) 200L,7,"Litware, Inc.",-56420.0,90.0,0.0,1039,1,0,-56330.0
+124,Ogre battery-powered slippers (Green) L,4,"Fabrikam, Inc.",-5933.0,23.0,0.0,1068,1,0,-5910.0
+106,Alien officer hoodie (Black) 5XL,4,"Fabrikam, Inc.",-5549.0,8.0,0.0,1009,1,0,-5541.0
+180,Shipping carton (Brown) 279x254x217mm,7,"Litware, Inc.",-143675.0,275.0,0.0,1035,2,0,-143400.0
+192,Black and orange fragile despatch tape 48mmx100m,7,"Litware, Inc.",-193680.0,396.0,0.0,977,1,0,-193284.0
+140,Furry animal socks (Pink) L,4,"Fabrikam, Inc.",-68328.0,312.0,0.0,1038,1,0,-68016.0
+10,USB food flash drive - chocolate bar,12,The Phone Company,-5769.0,111.0,0.0,1068,1,0,-5658.0
+156,10 mm Double sided bubble wrap 10m,7,"Litware, Inc.",-54960.0,110.0,0.0,984,1,0,-54850.0
+170,20 mm Anti static bubble wrap (Blue) 50m,7,"Litware, Inc.",-56820.0,160.0,0.0,1033,1,0,-56660.0
+60,RC toy sedan car with remote control (Blue) 1/50 scale,10,Northwind Electric Cars,-5780.0,83.0,0.0,1039,1,0,-5697.0
+61,RC toy sedan car with remote control (Green) 1/50 scale,10,Northwind Electric Cars,-5869.0,83.0,0.0,1083,1,0,-5786.0
+123,Ogre battery-powered slippers (Green) M,4,"Fabrikam, Inc.",-5950.0,25.0,0.0,1059,1,0,-5925.0
+5,USB food flash drive - hamburger,12,The Phone Company,-5571.0,99.0,3.0,1046,1,1,-5469.0
+148,Halloween skull mask (Gray) L,4,"Fabrikam, Inc.",-73896.0,168.0,0.0,1099,1,0,-73728.0
+145,Halloween zombie mask (Light Brown) XL,4,"Fabrikam, Inc.",-72372.0,156.0,0.0,1071,1,0,-72216.0
+56,IT joke mug - hardware: part of the computer that can be kicked (White),5,Graphic Design Institute,-5781.0,32.0,0.0,1067,1,0,-5749.0
+31,Developer joke mug - Oct 31 = Dec 25 (Black),5,Graphic Design Institute,-5814.0,42.0,0.0,1053,1,0,-5772.0
+223,Chocolate echidnas 250g,1,A Datum Corporation,-15504.0,744.0,0.0,115,2,0,-14760.0

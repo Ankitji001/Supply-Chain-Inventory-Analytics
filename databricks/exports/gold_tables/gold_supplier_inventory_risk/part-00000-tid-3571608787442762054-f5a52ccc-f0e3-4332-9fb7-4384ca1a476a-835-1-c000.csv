@@ -1,0 +1,8 @@
+SupplierID,SupplierName,ProductCount,TotalQuantityOnHand,TotalInventoryValue,ProductsBelowReorder,ProductsBelowTarget,TotalReplenishmentQuantity,EstimatedReplenishmentCost,InventoryValueShare
+7,"Litware, Inc.",67,12512904,1.2270597685000002E8,1,1,68,219.8,25.82
+4,"Fabrikam, Inc.",74,8238681,8.0264004E7,1,1,21,164.0,16.89
+2,"Contoso, Ltd.",3,100924,555082.0,0,0,0,0.0,0.12
+10,Northwind Electric Cars,18,2476421,1.531405525E8,0,0,0,0.0,32.22
+12,The Phone Company,15,3423053,1.020422515E8,0,0,0,0.0,21.47
+1,A Datum Corporation,8,870436,4327483.0,0,0,0,0.0,0.91
+5,Graphic Design Institute,42,2720877,1.22439465E7,0,0,0,0.0,2.58

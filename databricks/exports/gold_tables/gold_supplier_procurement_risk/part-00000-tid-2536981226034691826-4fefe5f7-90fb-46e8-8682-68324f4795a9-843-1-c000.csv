@@ -1,0 +1,8 @@
+SupplierID,SupplierName,TotalPurchaseOrders,TotalPurchaseOrderLines,TotalOrderedOuters,TotalReceivedOuters,OutstandingQuantity,TotalProcurementValue,TotalReceivedValue,TotalOutstandingValue,FinalizedPurchaseOrders,OpenPurchaseOrders,ProcurementSharePercentage,ProductCount,TotalQuantityOnHand,TotalInventoryValue,ProductsBelowReorder,ProductsBelowTarget,TotalReplenishmentQuantity,EstimatedReplenishmentCost,InventoryValueShare,ProcurementConcentrationScore,InventoryShortageScore,OpenProcurementScore,InventoryConcentrationScore,SupplierRiskScore,SupplierRiskLevel
+7,"Litware, Inc.",985,2477,2710170,2702432,7738,2.668569765E8,2.661155879E8,741388.6,984,1,28.19,67,12512904,1.2270597685000002E8,1,1,68,219.8,25.82,2,2,1,1,6,High Risk
+4,"Fabrikam, Inc.",1055,5802,7595794,7577583,18211,6.79696728E8,6.78066222E8,1630506.0,1054,1,71.8,74,8238681,8.0264004E7,1,1,21,164.0,16.89,3,2,1,0,6,High Risk
+2,"Contoso, Ltd.",1,3,57,57,0,313.5,313.5,0.0,1,0,0.0,3,100924,555082.0,0,0,0,0.0,0.12,0,0,0,0,0,Low Risk
+10,Northwind Electric Cars,10,18,1256,1256,0,78816.5,78816.5,0.0,10,0,0.01,18,2476421,1.531405525E8,0,0,0,0.0,32.22,0,0,0,1,1,Low Risk
+12,The Phone Company,5,15,1595,1595,0,50820.0,50820.0,0.0,5,0,0.01,15,3423053,1.020422515E8,0,0,0,0.0,21.47,0,0,0,0,0,Low Risk
+1,A Datum Corporation,5,10,221,221,0,25023.0,25023.0,0.0,5,0,0.0,8,870436,4327483.0,0,0,0,0.0,0.91,0,0,0,0,0,Low Risk
+5,Graphic Design Institute,13,42,1442,1442,0,6489.0,6489.0,0.0,13,0,0.0,42,2720877,1.22439465E7,0,0,0,0.0,2.58,0,0,0,0,0,Low Risk
